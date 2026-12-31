@@ -1,26 +1,9 @@
 {
   "version": 1,
   "city": "London",
-  "generatedAt": "2026-12-31T06:55:03Z",
+  "generatedAt": "2026-12-31T18:36:16Z",
   "attribution": "Event data provided by curated London picks",
   "events": [
-    {
-      "id": "curated-mail-rail",
-      "title": "Postal Museum Mail Rail Ride",
-      "venue": "The Postal Museum",
-      "area": "Clerkenwell",
-      "startDate": "2026-12-31T10:30:00Z",
-      "endDate": "2026-12-31T16:30:00Z",
-      "category": "Family",
-      "priceSummary": "From £17",
-      "isFree": false,
-      "imageURL": "",
-      "sourceURL": "https://www.postalmuseum.org/discover/attractions/mail-rail/",
-      "source": "Curated",
-      "shortDescription": "Ride the underground Mail Rail and explore the Sorted! play space.",
-      "isKidFriendly": true,
-      "isKidsOnly": false
-    },
     {
       "id": "curated-borough-market",
       "title": "Borough Market Winter Producers Evening",
